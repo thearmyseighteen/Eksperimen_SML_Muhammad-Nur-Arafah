@@ -1,0 +1,11 @@
+# Grafana Contact Point Configuration
+contact_points:
+  - name: 'WhatsApp_BBPOM_Jayapura'
+    receivers:
+      - type: 'webhook'
+        url: 'https://api.whatsapp.com/send?phone=628xxxx'
+        text: 'Alert: {{ .CommonAnnotations.summary }} - Value: {{ .Values }}'
+  - name: 'Email_Petugas'
+    receivers:
+      - type: 'email'
+        to: 'mnurarafah18@gmail.com'

@@ -1,0 +1,53 @@
+groups:
+  - name: pangan_impor_alerts
+    interval: 30s
+    rules:
+      # ALERT 1: CPU Usage > 80%
+      - alert: HighCPUUsage
+        expr: system_cpu_usage_percent > 80
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "CPU usage tinggi pada prediction server"
+          description: "CPU usage di atas 80% selama 1 menit (current: {{ $value }}%)"
+      
+      # ALERT 2: Memory Usage > 85%
+      - alert: HighMemoryUsage
+        expr: system_memory_usage_percent > 85
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Memory usage tinggi"
+          description: "Memory usage di atas 85% (current: {{ $value }}%)"
+      
+      # ALERT 3: Model Accuracy Drop < 95%
+      - alert: ModelAccuracyDrop
+        expr: model_accuracy < 0.95
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Akurasi model menurun!"
+          description: "Akurasi model di bawah 95% (current: {{ $value }}). Target: 98.22%"
+      
+      # ALERT 4: High Failure Rate > 5%
+      - alert: HighFailureRate
+        expr: rate(model_prediction_failure_total[5m]) > 0.05
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Tingkat kegagalan prediksi tinggi"
+          description: "Failure rate di atas 5% dalam 5 menit terakhir"
+      
+      # ALERT 5: Many High Risk Predictions
+      - alert: ManyHighRiskPredictions
+        expr: rate(high_risk_predictions_total[1h]) > 50
+        for: 5m
+        labels:
+          severity: info
+        annotations:
+          summary: "Volume prediksi risiko tinggi meningkat"
+          description: "Lebih dari 50 prediksi risiko tinggi per jam dalam 1 jam terakhir"

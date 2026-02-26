@@ -1,0 +1,7 @@
+alert: Low_RSquared_Performance
+expr: model_r2_score < 0.7
+for: 5m
+labels:
+  severity: warning
+annotations:
+  summary: "Performa R-Squared Menurun"

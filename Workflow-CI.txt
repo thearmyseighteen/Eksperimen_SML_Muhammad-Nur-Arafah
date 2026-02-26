@@ -1,0 +1,13 @@
+# D-Audit Continuous Integration Workflow
+# Path: .github/workflows/main.yml
+
+Pipeline Configuration:
+1. Trigger: Push to main branch
+2. Environment: Ubuntu-latest
+3. Steps:
+   - Checkout code
+   - Setup Python 3.9
+   - Install dependencies (requirements.txt)
+   - Run linter (flake8)
+   - Execute model training (modelling.py)
+   - Log metrics to DagsHub/MLflow

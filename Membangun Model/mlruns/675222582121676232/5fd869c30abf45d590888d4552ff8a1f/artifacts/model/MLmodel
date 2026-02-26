@@ -1,0 +1,30 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.17.2
+model_size_bytes: 2718751
+model_uuid: b0d6cab912c04b7b88b43dcc28461e81
+run_id: 5fd869c30abf45d590888d4552ff8a1f
+signature:
+  inputs: '[{"type": "long", "name": "Izin Edar", "required": true}, {"type": "long",
+    "name": "Uji Laboratorium", "required": true}, {"type": "long", "name": "Respons
+    (Mens Rea)", "required": true}, {"type": "long", "name": "Volume Barang", "required":
+    true}, {"type": "long", "name": "Residivis", "required": true}, {"type": "long",
+    "name": "Klasifikasi Sarana", "required": true}, {"type": "long", "name": "Sebaran
+    Produk", "required": true}, {"type": "long", "name": "Status Subjek", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int32", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-02-26 12:38:40.420327'

@@ -1,0 +1,6 @@
+{
+  "dataframe_split": {
+    "columns": ["Izin Edar", "Uji Laboratorium", "Respons (Mens Rea)", "Volume Barang", "Residivis", "Klasifikasi Sarana", "Sebaran Produk", "Status Subjek"],
+    "data": [[20, 20, 15, 10, 10, 15, 15, 2]]
+  }
+}

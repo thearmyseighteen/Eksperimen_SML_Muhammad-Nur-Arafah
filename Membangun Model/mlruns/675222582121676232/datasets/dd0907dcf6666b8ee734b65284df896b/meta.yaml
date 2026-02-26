@@ -1,0 +1,13 @@
+digest: b8d44505
+name: dataset
+profile: '{"num_rows": 899, "num_elements": 7192}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "Izin Edar", "required": true},
+  {"type": "long", "name": "Uji Laboratorium", "required": true}, {"type": "long",
+  "name": "Respons (Mens Rea)", "required": true}, {"type": "long", "name": "Volume
+  Barang", "required": true}, {"type": "long", "name": "Residivis", "required": true},
+  {"type": "long", "name": "Klasifikasi Sarana", "required": true}, {"type": "long",
+  "name": "Sebaran Produk", "required": true}, {"type": "long", "name": "Status Subjek",
+  "required": true}]}'
+source: '{"tags": {"mlflow.user": "ACER", "mlflow.source.name": "modelling.py", "mlflow.source.type":
+  "LOCAL"}}'
+source_type: code

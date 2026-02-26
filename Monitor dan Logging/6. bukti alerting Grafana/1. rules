@@ -1,0 +1,7 @@
+alert: High_MAE_Error
+expr: model_mae_score > 0.5
+for: 1m
+labels:
+  severity: critical
+annotations:
+  summary: "Tingkat Error MAE Melebihi Batas"

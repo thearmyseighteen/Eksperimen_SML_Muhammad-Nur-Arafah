@@ -1,0 +1,16 @@
+artifact_uri: file:D:/Muhammad Nur Arafah/project dicoding/SUBMISSION-MSML/Membangun
+  Model/mlruns/675222582121676232/735cda0d2a744d7eb338bcf70012e619/artifacts
+end_time: 1772109607591
+entry_point_name: ''
+experiment_id: '675222582121676232'
+lifecycle_stage: active
+run_id: 735cda0d2a744d7eb338bcf70012e619
+run_name: RandomForest_Basic
+run_uuid: 735cda0d2a744d7eb338bcf70012e619
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772109599425
+status: 3
+tags: []
+user_id: ACER
